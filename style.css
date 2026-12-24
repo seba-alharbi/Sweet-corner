@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff8f5;
+    color: #76545a;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.main-header {
+    padding: 65px 20px 45px;
+}
+
+.main-header h1 {
+    color: #bd8291;
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+.main-header p {
+    margin-top: 12px;
+    color: #9c777d;
+    font-size: 16px;
+}
+
+.home-menu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.menu-item {
+    background: #ffffff;
+    padding: 30px 10px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #805d64;
+    border: 1px solid #f1dce0;
+    box-shadow: 0 5px 15px #e8cdd133;
+    transition: 0.3s;
+}
+
+.menu-item:active {
+    transform: scale(0.96);
+}
+
+.menu-item span {
+    font-size: 42px;
+}
+
+.menu-item h3 {
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+footer {
+    margin-top: 45px;
+    padding: 20px;
+    color: #b58b91;
+    font-size: 13px;
+}
+.back-button {
+    display: inline-block;
+    background: #bd8291;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin: 10px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #f1dce0;
+    border-radius: 18px;
+    padding: 12px;
+    box-shadow: 0 5px 15px #e8cdd133;
+}
+
+.product-card img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.product-card h3 {
+    margin: 12px 0;
+    color: #a96f7d;
+}
+
+.product-card p {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.product-card strong {
+    display: block;
+    color: #bd8291;
+    margin: 10px;
+}
+
+.product-card button {
+    background: #bd8291;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+@media (max-width: 350px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.cart-section {
+    background: white;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px 18px;
+    border-radius: 20px;
+    border: 1px solid #f1dce0;
+    box-shadow: 0 5px 15px #e8cdd133;
+}
+
+.cart-section h2 {
+    color: #bd8291;
+    margin-bottom: 20px;
+}
+
+.cart-section p {
+    margin: 15px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #fff8f5;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 12px;
+    flex-wrap: wrap;
+}
+
+.cart-item button {
+    background: #d89aa8;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 8px;
+}
+
+.cart-section h3 {
+    color: #a96f7d;
+    margin: 20px;
+}
+
+.clear-button {
+    background: #bd8291;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.about-section {
+    background: white;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #e8cdd133;
+}
+
+.about-section img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-section h2 {
+    color: #bd8291;
+    margin: 25px 0 15px;
+}
+
+.about-section p {
+    line-height: 2;
+    margin: 12px 0;
+}
+
+.about-section h3 {
+    color: #bd8291;
+    margin-top: 25px;
+}
+.contact-section {
+    background: white;
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #e8cdd133;
+}
+
+.contact-section h2 {
+    color: #bd8291;
+    margin-bottom: 20px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 15px 0;
+    border: 1px solid #efd5db;
+    border-radius: 10px;
+    font-family: Arial;
+    font-size: 15px;
+}
+
+.contact-section textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact-section button {
+    background: #bd8291;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 12px;
+    width: 100%;
+}

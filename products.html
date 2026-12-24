@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجاتنا | Sweet Corner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Our Desserts 🍓</h1>
+        <p>اختاري حلاك المفضل</p>
+    </header>
+
+    <a href="index.html" class="back-button">العودة للرئيسية</a>
+
+    <div id="products" class="products-grid">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="كيكة شوكولاتة">
+            <h3>كيكة الشوكولاتة</h3>
+            <p>لذيذة وغنية بالشوكولاتة</p>
+            <strong>35 ريال</strong>
+            <button onclick="addToCart('كيكة الشوكولاتة', 35)">أضيفي للسلة</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=500" alt="كب كيك">
+            <h3>كب كيك</h3>
+            <p>حلا صغير ولذيذ</p>
+            <strong>12 ريال</strong>
+            <button onclick="addToCart('كب كيك', 12)">أضيفي للسلة</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500" alt="كوكيز">
+            <h3>كوكيز</h3>
+            <p>كوكيز بالشوكولاتة</p>
+            <strong>15 ريال</strong>
+            <button onclick="addToCart('كوكيز', 15)">أضيفي للسلة</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500" alt="دونات">
+            <h3>دونات</h3>
+            <p>دونات بطبقة لذيذة</p>
+            <strong>10 ريال</strong>
+            <button onclick="addToCart('دونات', 10)">أضيفي للسلة</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
